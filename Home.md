@@ -6,5 +6,5 @@ We host Deveroom documentation pages here.
 * [[Installation]]
 * [[Configuration]]
 * Important concepts
-  * [[Discover bindings from the project|DiscoverBindings]]
+  * [[Discover bindings from the project|Discover-Bindings]]
   * [[Support for SpecFlow assembly references (non-NuGet)|SpecFlow-Assembly-References]]
