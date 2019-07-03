@@ -1,0 +1,1 @@
+In order to install Deveroom, open your Visual Studio, select "Tools / Extensions and Updates..." from the menu, switch to "Online" and search for "Deveroom". Click on the "Download" button for the Deveroom extension. You need to restart Visual Studio to finalize the installation. 
