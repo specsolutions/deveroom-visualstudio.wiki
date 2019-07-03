@@ -1,4 +1,4 @@
-# Support for SpecFlow assembly references (non NuGet)
+# Support for SpecFlow assembly references (non-NuGet)
 
 Normally Deveroom can detect all SpecFlow project setting based on the installed NuGet packages.
 
