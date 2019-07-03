@@ -1,3 +1,5 @@
+# Support for SpecFlow assembly references (non NuGet)
+
 Normally Deveroom can detect all SpecFlow project setting based on the installed NuGet packages.
 
 When the SpecFlow package is configured with direct assembly references, you might need to specify further settings in the [[Deveroom configuration file|Configuration]] (`deveroom.json`). This pages describes the necessary settings. 
