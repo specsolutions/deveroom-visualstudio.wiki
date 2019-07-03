@@ -10,6 +10,8 @@ You can add Deveroom configuration files to your project using the "Add / New It
 
 Editing the Deveroom configuration file is supported by a JSON schema, that enables auto-completion and documentation in Visual Studio.
 
+Any file or folder path setting int he configuration file can contain a path that is either absolute or relative to the location of the configuration file. You can also use environment variables in these path settings, using the `%ENVVAR%` format, e.g. `"generatorFolder": "%USERPROFILE%\\.nuget\\packages\\SpecFlow\\2.3.1\\tools"`.
+
 _Note: Currently you need to build your project to apply the configuration changes you have made in the `deveroom.json` file._
 
 ## Sample configuration file
