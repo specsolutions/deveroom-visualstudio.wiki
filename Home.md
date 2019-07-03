@@ -7,4 +7,4 @@ We host Deveroom documentation pages here.
 * [[Configuration]]
 * Important concepts
   * [[Discover bindings from the project|DiscoverBindings]]
-  * [[Support for SpecFlow assembly references (non-NuGet)|SpecFlowAssemblyReferences]]
+  * [[Support for SpecFlow assembly references (non-NuGet)|SpecFlow-Assembly-References]]
