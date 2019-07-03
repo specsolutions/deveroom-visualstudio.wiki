@@ -11,3 +11,8 @@
 
 * .NET Framework (for SpecFlow v1.9-v3)
 * .NET Core (for SpecFlow v3)
+
+## Project formats
+
+* Classic project format
+* SDK-style project format
