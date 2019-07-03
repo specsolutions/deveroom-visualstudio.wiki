@@ -2,9 +2,9 @@ Welcome to the Deveroom for Visual Studio wiki!
 
 We host Deveroom documentation pages here.
 
-* Supported Visual Studio and SpecFlow versions
-* Installation
-* Configuration
+* [[Supported Visual Studio and SpecFlow versions|Compatibility]]
+* [[Installation]]
+* [[Configuration]]
 * Important concepts
-  * Discover bindings from the project
-  * Support for SpecFlow assembly references (non-NuGet)
+  * [[Discover bindings from the project|DiscoverBindings]]
+  * [[Support for SpecFlow assembly references (non-NuGet)|SpecFlowAssemblyReferences]]
